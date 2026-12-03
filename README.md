@@ -1,7 +1,14 @@
 # dasturlash 
-## maruza 
+## topshiriqlar 
+### maruza
 - 1
 - 2 
 - 3
-
-
+#### amaliy 
+- 1
+- 2
+- 3
+##### tajriba 
+- 1
+- 2
+- 3 
